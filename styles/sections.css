@@ -9,6 +9,9 @@ section#kit {
   & img[src*="pin"] {
     width: 222px;
     height: 254px;
+    z-index: -1;
+    transform: translate(250px, 350px);
+    animation: pin 1s 10s forwards ease-in-out;
   }
 
   & img[src*="book.png"] {
@@ -22,10 +25,26 @@ section#kit {
     height: 536px;
   }
 
+  & img[src*="yellow"] {
+    z-index: -1;
+    transform: translate(-300px, 50px);
+    animation: yellow-animation 1s 10s forwards ease-in-out;
+  }
+
+  & img[src*="purple"] {
+    z-index: -2;
+    transform: translate(-500px, 50px);
+    animation: purple-animation 1s 10s forwards ease-in-out;
+  }
+
   & h2 {
     display: flex;
     align-items: center;
     padding-inline: .5rem;
+  }
+
+  & .tchetche {
+    margin-top: 300px;
   }
 
   & svg {
@@ -34,7 +53,26 @@ section#kit {
   }
 
   & p {
-    margin-bottom: 100px;
+    margin-bottom: 300px;
+  }
+}
+
+@keyframes yellow-animation {
+  to {
+    transform: translate(-100px, -70px);
+    rotate: 10deg;
+  }
+}
+
+@keyframes purple-animation {
+  to {
+    transform: translate(-150px, 0px) rotate(20deg);
+  }
+}
+
+@keyframes pin {
+  to {
+    transform: translate(100px, 450px) rotate(-10deg);
   }
 }
 
@@ -60,6 +98,7 @@ section#pricing {
   & .cards {
     display: flex;
     gap: 20px;
+    justify-content: center;
   }
 
   & .card {
@@ -72,6 +111,7 @@ section#pricing {
     padding: 32px 32px 28px;
     width: 288px;
     height: 416px;
+    transition: transform 1s;
 
     & h3 {
       position: absolute;
@@ -112,17 +152,25 @@ section#pricing {
       color: var(--text-label);
     }
 
-    &.semi {
-      & img[src*="bunny"] {
-        width: 45px;
-        position: absolute;
-        left: 20px;
-        top: -45px;
-        z-index: -1;
-      }
+    &.month {
+      rotate: -10deg;
+      z-index: 0;
+      transform: translateY(50px);
+    }
+
+    & img[src*="bunny"] {
+      z-index: -1;
+      width: 45px;
+      position: absolute;
+      left: 20px;
+      top: -43px;
     }
 
     &.year {
+      rotate: 10deg;
+      z-index: 0;
+      transform: translateY(50px);
+
       & ul {
         bottom: 60px;
       }
@@ -163,6 +211,19 @@ section#pricing {
 
   & .card:hover {
     background-color: var(--shape-hover);
+    z-index: 2;
+
+    &.month {
+      transform: translateY(40px);
+    }
+
+    &.semi {
+      transform: translateY(-10px);
+    }
+
+    &.year {
+      transform: translateY(40px);
+    }
 
     & h3 {
       color: var(--pink-light);
