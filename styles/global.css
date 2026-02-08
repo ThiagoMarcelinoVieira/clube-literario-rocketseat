@@ -56,3 +56,7 @@ a {
 img[src*="star"] {
   width: 14px;
 }
+
+.flex {
+  display: flex;
+}

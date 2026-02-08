@@ -1,0 +1,142 @@
+section#kit {
+  text-align: center;
+  height: 1586px;
+
+  & .flex {
+    justify-content: center;
+  }
+
+  & img[src*="pin"] {
+    width: 222px;
+    height: 254px;
+  }
+
+  & img[src*="book.png"] {
+    width: 467px;
+    height: 617px;
+  }
+
+  & img[src*="yellow"],
+  & img[src*="purple"] {
+    width: 172px;
+    height: 536px;
+  }
+}
+
+section#pricing {
+  text-align: center;
+
+  & li {
+    display: flex;
+  }
+
+  & .cards {
+    display: flex;
+    gap: 20px;
+  }
+
+  & .card {
+    display: flex;
+    position: relative;
+    flex-direction: column;
+    background-color: var(--shape-base);
+    border: 1px solid var(--shape-stroke);
+    border-radius: 24px;
+    padding: 32px 32px 28px;
+    width: 288px;
+    height: 416px;
+
+    & h3 {
+      position: absolute;
+      top: 32px;
+      left: 32px;
+      font: bold 16px/normal var(--ff);
+      color: var(--blue-light);
+    }
+
+    & span {
+      position: absolute;
+      top: 24px;
+      right: 24px;
+      font: bold 10px/normal var(--ff);
+      color: var(--text-body);
+      letter-spacing: 5%;
+      background-color: var(--shape-stroke);
+      border-radius: 999px;
+      padding: 9px 20px;
+    }
+
+    & price {
+      margin-top: 50px;
+      font: bold 40px/normal var(--ff);
+      color: var(--text-title);
+    }
+
+    & p {
+      font: bold 16px/normal var(--ff);
+      display: flex;
+      align-items: end;
+    }
+
+    & small {
+      text-align: left;
+      margin-top: .5rem;
+      font-size: 14px;
+      color: var(--text-label);
+    }
+
+    &.year {
+      & ul {
+        bottom: 60px;
+      }
+    }
+
+    & ul {
+      position: absolute;
+      bottom: 92px;
+
+      & p {
+        font: normal 12px/140% var(--ff);
+        color: var(--text-body);
+        display: flex;
+        align-items: center;
+      }
+    }
+
+    & svg {
+      color: var(--blue-base);
+      width: 14px;
+      margin-right: .5rem;
+    }
+
+    & a {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 198px;
+      background-color: var(--blue-dark);
+      border-radius: .5rem;
+      width: fill;
+      height: 40px;
+      padding-inline: 20px;
+      font: bold 14px/normal var(--ff);
+      color: var(--text-title);
+    }
+  }
+
+  & .card:hover {
+    background-color: var(--shape-hover);
+
+    & h3 {
+      color: var(--pink-light);
+    }
+
+    & svg {
+      color: var(--pink-base);
+    }
+
+    & a {
+      background-color: var(--pink-dark);
+    }
+  }
+}
