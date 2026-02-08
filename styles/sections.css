@@ -21,10 +21,37 @@ section#kit {
     width: 172px;
     height: 536px;
   }
+
+  & h2 {
+    display: flex;
+    align-items: center;
+    padding-inline: .5rem;
+  }
+
+  & svg {
+    color: var(--pink-base);
+    width: 2rem;
+  }
+
+  & p {
+    margin-bottom: 100px;
+  }
 }
 
 section#pricing {
   text-align: center;
+  height: 1234px;
+
+  & h2 {
+    margin-bottom: 150px;
+  }
+
+  & #stars {
+    & svg {
+      position: absolute;
+      color: var(--pink-base);
+    }
+  }
 
   & li {
     display: flex;
@@ -83,6 +110,16 @@ section#pricing {
       margin-top: .5rem;
       font-size: 14px;
       color: var(--text-label);
+    }
+
+    &.semi {
+      & img[src*="bunny"] {
+        width: 45px;
+        position: absolute;
+        left: 20px;
+        top: -45px;
+        z-index: -1;
+      }
     }
 
     &.year {

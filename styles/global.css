@@ -60,3 +60,8 @@ img[src*="star"] {
 .flex {
   display: flex;
 }
+
+.column {
+  display: flex;
+  flex-direction: column;
+}
