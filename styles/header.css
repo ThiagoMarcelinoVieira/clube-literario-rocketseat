@@ -32,6 +32,11 @@ nav {
     font: bold .875rem/normal var(--ff);
     width: 89px;
     height: 40px;
+    transition: scale .5s;
+  }
+
+  & a:hover {
+    scale: 1.2;
   }
 }
 

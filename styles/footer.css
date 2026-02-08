@@ -12,6 +12,18 @@ footer {
   & .social-medias {
     margin-top: 12px;
     gap: 1rem;
+
+    & img {
+      cursor: pointer;
+      padding: .5rem;
+      transition: scale .5s;
+    }
+
+    & img:hover {
+      background-color: var(--shape-stroke);
+      scale: 1.2;
+      border-radius: 50%;
+    }
   }
 
   & ul {
