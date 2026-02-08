@@ -2,40 +2,44 @@
 <html lang="pt-BR">
 
 <head>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Encantos Literários</title>
   <link rel="stylesheet" href="styles/index.css">
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
 </head>
 
 <body>
   <header>
     <nav>
-      <img src="assets/logo-horizontal.svg" alt="Encantos Literários">
+      <img src="assets/icons/logo-horizontal.svg" alt="Encantos Literários">
 
       <a href="#pricing">Assinar</a>
     </nav>
-  </header>
 
-  <main>
     <section id="hero">
       <h1>Desperte a sua imaginação e explore novos mundos</h1>
       <p>Junte-se ao clube de assinatura Encantos Literários e descubra maravilhas e aventuras a cada página</p>
-      <img src="assets/hero-background.png" alt="">
-      <div>
-        <img src="assets/mystery-opened-spellbook.png" alt="">
-        <p>Receba todo mês um <span>livro surpresa</span> do seu tema favorito, acompanhando de <span>brindes
-            exclusivos</span> que tornarão a sua experiência literária <span>encantadora</span></p>
-        <img src="assets/mystery-ouija-planchette.png" alt="">
-        <img src="assets/mystery-crystal-ball.png" alt="">
-      </div>
     </section>
 
+    <section id="frase">
+      <img src="assets/mystery-opened-spellbook.png" alt="">
+      <p>Receba todo mês um <span>livro surpresa</span> do seu tema favorito, acompanhando de <span>brindes
+          exclusivos</span> que tornarão a sua experiência literária <span>encantadora</span></p>
+      <img src="assets/mystery-ouija-planchette.png" alt="">
+      <img src="assets/mystery-crystal-ball.png" alt="">
+    </section>
+  </header>
+
+  <main>
     <section id="kit">
       <div>
-        <img src="assets/star.svg" alt="">
+        <img src="assets/icons/star.svg" alt="">
         <h2>Conheça o kit mensal</h2>
-        <img src="assets/star.svg" alt="">
+        <img src="assets/icons/star.svg" alt="">
         <p>Recebe uma caixa surpresa todos os meses</p>
       </div>
 
@@ -55,7 +59,7 @@
         <img src="assets/icons/star.svg" alt="">
       </div>
 
-      <div class="month">
+      <div class="card month">
         <h3>Mensal</h3>
         <price>R$ 59,90</price>
         <p>/mês</p>
@@ -79,7 +83,7 @@
         <a href="#">Assinar mensal</a>
       </div>
 
-      <div class="semi">
+      <div class="card semi">
         <h3>Semestral</h3>
         <span>POPULAR</span>
         <price>R$ 52,90</price>
@@ -108,7 +112,7 @@
         <a href="#">Assinar semestral</a>
       </div>
 
-      <div class="year">
+      <div class="card year">
         <h3>Anual</h3>
         <price>R$ 48,90</price>
         <p>/mês</p>
